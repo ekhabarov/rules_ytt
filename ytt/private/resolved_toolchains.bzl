@@ -16,7 +16,6 @@ def _resolved_toolchain_impl(ctx):
 resolved_toolchain = rule(
     implementation = _resolved_toolchain_impl,
     toolchains = ["//ytt:toolchain_type"],
-    incompatible_use_toolchain_transition = True,
     doc = """\
         Exposes a concrete toolchain which is the result of Bazel resolving the
         toolchain for the execution or target platform.
